@@ -1,28 +1,4 @@
 # 📦 Components
-
-Project structure:
-
-Frontend/
-├── public
-├── src/
-│   ├── assets
-│   ├── components/
-│   │   ├── **Counter.tsx**
-│   │   ├── **Footer.tsx**
-│   │   ├── **Hero.tsx**
-│   │   └── **Navbar.tsx**
-│   ├── App.tsx          // Contains the router
-│   ├── **banner.tsx**
-│   ├── index.css
-│   ├── **index.tsx**
-│   ├── **main.tsx**
-│   ├── **policy.tsx**
-│   ├── **terms.tsx**
-│   └── vite-env.d.ts
-├── .env                // Your environment variables
-├── .htaccess
-└── package.json
-
 ## 🛣️ Routes
 
 The application has **four primary routes** that serve the entire frontend.
