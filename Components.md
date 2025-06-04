@@ -49,3 +49,27 @@ This enables user interactions like opening dropdowns or modals. Without this, P
 The backend provides data to the frontend. To connect, use the following fetch method.
 
 Assuming you've already defined the backend domain in the `.env` file, the example below demonstrates how to send a POST request and handle the response:
+```tsx
+const handleSubmit = async (e: React.MouseEvent<HTMLButtonElement>) => {
+        e.preventDefault();
+        try {
+            const response = await fetch(`${import.meta.env.VITE_DOMAIN}/api/genlink`, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    longLink: longLink,
+                    customLink: customLink
+                })
+            })
+            const data = await response.json();
+            if (data != "") {
+                setBackLink(data.link);
+                copyToClipboard(`${import.meta.env.VITE_DOMAIN_SELF}/${data.link}`);
+            }
+        } catch (error) {
+            setErrorMessage("Database error detected! Please contact the administrator at support@s0l1nk.xyz using the provided link.");
+            console.error(error)
+        }
+```
