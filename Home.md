@@ -20,7 +20,7 @@ npm run dev
 
 After that, the frontend will be available at:
 
-[http://localhost:5173/](http://localhost:5173/)
+👉 http://localhost:5173
 
 ❗You might see errors in the terminal or the browser DevTools at this point, because the **backend** is also required, along with a proper **`.env`** file.
 
@@ -33,5 +33,6 @@ VITE_DOMAIN=http://localhost:3000
 VITE_DOMAIN_SELF=http://localhost:5173
 ```
 
+🔍 Explanation of variables:
 - `VITE_DOMAIN`: The URL where the backend server is running.
 - `VITE_DOMAIN_SELF`: The URL of the frontend development server.
