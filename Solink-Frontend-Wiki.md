@@ -1,5 +1,3 @@
-# Solink Frontend Wiki
-
 The frontend is built using the **React** framework, and I used **TypeScript** for handling logic and API requests.
 
 The design is styled with **Tailwind CSS**, enhanced by a third-party UI library called **Preline**.
